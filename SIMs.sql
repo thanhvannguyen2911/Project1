@@ -1,0 +1,6 @@
+SELECT TOP (1000) [UserID]
+      ,[Username]
+      ,[PasswordHash]
+      ,[Role]
+      ,[CreatedAt]
+  FROM [SIMs].[dbo].[Users]
